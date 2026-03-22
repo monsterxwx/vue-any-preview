@@ -1,0 +1,4 @@
+# pnpm-workspace.yaml
+packages:
+  - 'packages/*'
+  - 'play' # 本地测试的游乐场
